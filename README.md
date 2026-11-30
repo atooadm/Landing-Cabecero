@@ -3,7 +3,7 @@
 Landing corta, en español (Colombia), de **Santiago Asesor / Smart EV Power**.
 Sitio estático en `docs/`. Sirve en GitHub Pages gratis, sin build.
 
-El producto en las fotos es **Aprix**. El precio publicado es **$279.900** por un cabecero y **$499.900** por el par (los dos). No inventes otros cobros, ciudades ni un número de WhatsApp.
+El producto en las fotos es **Aprix**. Solo se vende el par: **antes $959.800**, **ahora $479.900 las dos** (ahorro **$479.900**). No se vende una sola tablet. No inventes envío, garantía ni ciudades.
 
 ## Verla en el computador
 
@@ -14,17 +14,13 @@ python3 -m http.server 8080
 
 Abre [http://localhost:8080](http://localhost:8080).
 
-## TODO: número de WhatsApp
+## WhatsApp
 
-El enlace sigue siendo un marcador:
+Número: **320 880 6335** (`573208806335` en el enlace).
 
-`https://wa.me/XXXXXXXXXXX`
+El mensaje que se abre pide el par (cantidad 2), el carro y la ciudad:
 
-**Antes de publicar**, busca `XXXXXXXXXXX` en `docs/index.html` y cámbialo en todos los enlaces.
-
-Solo dígitos, con indicativo de país, sin `+` ni espacios. Colombia: `57` y los 10 dígitos del celular.
-
-El mensaje que se abre dice: “Hola Santiago, quiero información del cabecero con tablet.”
+“Hola Santiago, quiero el par de cabeceros con tablet, cantidad 2, por $479.900. Mi carro es ____ y mi ciudad es ____.”
 
 ## Fotos que usa la página
 
@@ -58,6 +54,6 @@ GitHub la confirma arriba en esa pantalla. La primera vez puede tardar un minuto
 
 ## Qué no incluye
 
-- Ciudades de envío, otros cobros o un número de WhatsApp real. El precio del producto sí está: $279.900 y $499.900 el par.
+- Envío, garantía y ciudades. No están en la página. El precio sí está: solo el par, antes $959.800, ahora $479.900 las dos. WhatsApp: 320 880 6335.
 - Ficha técnica que no esté en las fotos (memoria, procesador, pulgadas).
 - El ancho de las patas es de 12 cm a 19 cm.
