@@ -3,7 +3,7 @@
 Landing corta, en español (Colombia), de **Santiago Asesor / Smart EV Power**.
 Sitio estático en `docs/`. Sirve en GitHub Pages gratis, sin build.
 
-El producto en las fotos es **Aprix**. El precio publicado es **$279.900** por un cabecero y **$499.900** por el par (los dos). No inventes otros cobros, ciudades ni un número de WhatsApp.
+El producto en las fotos es **Aprix**. Solo se vende el par: **antes $959.800**, **ahora $479.900 las dos** (ahorro **$479.900**). No se vende una sola tablet. No inventes envío, garantía ni ciudades.
 
 ## Verla en el computador
 
@@ -14,32 +14,32 @@ python3 -m http.server 8080
 
 Abre [http://localhost:8080](http://localhost:8080).
 
-## TODO: número de WhatsApp
+## WhatsApp
 
-El enlace sigue siendo un marcador:
+Número: **320 880 6335** (`573208806335` en el enlace).
 
-`https://wa.me/XXXXXXXXXXX`
+El mensaje que se abre pide el par (cantidad 2), el carro y la ciudad:
 
-**Antes de publicar**, busca `XXXXXXXXXXX` en `docs/index.html` y cámbialo en todos los enlaces.
+“Hola Santiago, quiero el par de cabeceros con tablet, cantidad 2, por $479.900. Mi carro es ____ y mi ciudad es ____.”
 
-Solo dígitos, con indicativo de país, sin `+` ni espacios. Colombia: `57` y los 10 dígitos del celular.
-
-El mensaje que se abre dice: “Hola Santiago, quiero información del cabecero con tablet.”
-
-## Fotos que usa la página
+## Fotos y videos que usa la página
 
 Están en `docs/assets/media/`:
 
 | Archivo | Dónde se ve |
 | --- | --- |
-| `00-hero-Car_seat_headrest_tablet_display_20260921164400.jpeg` | Héroe. Tablet en el carro, con una película |
+| `video-corto-aprix.mp4` | Arriba. Se reproduce solo, sin sonido, en bucle |
+| `video-completo-aprix.mp4` | Al final, después de las fotos. Se oprime para verlo |
+| `00-hero-Car_seat_headrest_tablet_display_20260921164400.jpeg` | En el carro. Tablet en el carro, con una película |
 | `02-calidad-comodidad.jpeg` | Calidad y comodidad. Cojín |
 | `03-ajuste-universal.jpeg` | Adaptable a cualquier vehículo. Infografía; ajuste de 12 cm a 19 cm |
-| `01-producto-apps.jpeg` | Tu centro de entretenimiento. Producto en estudio |
+| `01-producto-apps.jpeg` | Pantalla con Android 8.1. Producto en estudio |
 | `04-familia-viaje.jpeg` | Para los pasajeros de atrás |
 | `05-producto-pelicula.jpeg` | Pantalla de 10,1 pulgadas HD. Producto en estudio |
 
-Se pueden sumar más fotos o videos después, en esa misma carpeta, y enlazarlos en `docs/index.html`. La página ya no reserva marcos vacíos.
+El pedido va en la barra fija de abajo, en el celular y en el computador: «Promoción del 50%», antes $959.800, ahora $479.900, botón «Pedir ahora».
+
+Debajo del nombre dice: envío gratis a todo Bogotá. Envíos a otros lugares por cotizar.
 
 ## Publicar en GitHub Pages (gratis)
 
@@ -58,6 +58,6 @@ GitHub la confirma arriba en esa pantalla. La primera vez puede tardar un minuto
 
 ## Qué no incluye
 
-- Ciudades de envío, otros cobros o un número de WhatsApp real. El precio del producto sí está: $279.900 y $499.900 el par.
+- Garantía, días de envío y el valor del envío fuera de Bogotá. No están. Sí está el envío gratis a todo Bogotá; a otros lugares, por cotizar. El precio es solo el par: antes $959.800, ahora $479.900. WhatsApp: 320 880 6335.
 - Ficha técnica que no esté en las fotos (memoria, procesador, pulgadas).
 - El ancho de las patas es de 12 cm a 19 cm.
