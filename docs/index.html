@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cabecero con tablet integrada Aprix | Smart EV Power</title>
-  <meta name="description" content="Solo el par: antes $959.800, ahora $479.900 las dos. Envío gratis a todo Bogotá. WhatsApp 320 880 6335.">
-  <meta name="theme-color" content="#fbfaf8">
+  <title>Cabecero con tablet integrada Aprix · Promoción Navidad 2x1 | Smart EV Power</title>
+  <meta name="description" content="Promoción de Navidad 50% (2 por el precio de 1). Solo vendemos el par: antes $959.800, ahora $479.900 las dos. Envío gratis a todo Bogotá. WhatsApp 320 880 6335.">
+  <meta name="theme-color" content="#8f1d24">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://atooadm.github.io/Landing-Cabecero/">
-  <meta property="og:title" content="Cabecero con tablet integrada Aprix | Smart EV Power">
-  <meta property="og:description" content="2 por el precio de 1. Antes $959.800, ahora $479.900 las dos tablets. Pantalla HD de 10,1 pulgadas y Android 8.1 Oreo.">
+  <meta property="og:title" content="Cabecero con tablet integrada Aprix · 2 por el precio de 1 | Smart EV Power">
+  <meta property="og:description" content="Promoción del 50%: solo el par. Antes $959.800, ahora $479.900 las dos tablets. Pantalla HD de 10,1 pulgadas y Android 8.1 Oreo. Envío gratis a todo Bogotá.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
   <meta property="og:url" content="https://atooadm.github.io/Landing-Cabecero/">
@@ -20,144 +20,676 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <canvas id="snow-canvas" class="snow-canvas" aria-hidden="true"></canvas>
   <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <div class="holiday-top">
+    <div class="holiday-ribbon" role="note" aria-label="Oferta especial de Navidad">
+      <div class="wrap holiday-ribbon__inner">
+        <svg class="holiday-ribbon__star" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M12 1.5l2.7 7.8L22.5 12l-7.8 2.7L12 22.5l-2.7-7.8L1.5 12l7.8-2.7L12 1.5z"/>
+        </svg>
+        <span>Especial de Navidad · Promoción del 50% (2 por el precio de 1) · Envío gratis a todo Bogotá</span>
+        <svg class="holiday-ribbon__star" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M12 1.5l2.7 7.8L22.5 12l-7.8 2.7L12 22.5l-2.7-7.8L1.5 12l7.8-2.7L12 1.5z"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="christmas-lights" aria-hidden="true">
+      <svg class="christmas-lights__svg" viewBox="0 0 1200 32" preserveAspectRatio="none">
+        <path d="M0 4 Q75 20 150 6 T300 6 T450 6 T600 6 T750 6 T900 6 T1050 6 T1200 4" fill="none" stroke="#185137" stroke-width="2.5"/>
+        <g class="bulb bulb--gold"><rect x="72" y="11" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="75" cy="20" rx="4.5" ry="6.5" fill="#f3c14b"/></g>
+        <g class="bulb bulb--red"><rect x="147" y="5" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="150" cy="14" rx="4.5" ry="6.5" fill="#d9323c"/></g>
+        <g class="bulb bulb--pine"><rect x="222" y="11" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="225" cy="20" rx="4.5" ry="6.5" fill="#238a55"/></g>
+        <g class="bulb bulb--gold"><rect x="297" y="5" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="300" cy="14" rx="4.5" ry="6.5" fill="#f3c14b"/></g>
+        <g class="bulb bulb--red"><rect x="372" y="11" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="375" cy="20" rx="4.5" ry="6.5" fill="#d9323c"/></g>
+        <g class="bulb bulb--pine"><rect x="447" y="5" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="450" cy="14" rx="4.5" ry="6.5" fill="#238a55"/></g>
+        <g class="bulb bulb--gold"><rect x="522" y="11" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="525" cy="20" rx="4.5" ry="6.5" fill="#f3c14b"/></g>
+        <g class="bulb bulb--red"><rect x="597" y="5" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="600" cy="14" rx="4.5" ry="6.5" fill="#d9323c"/></g>
+        <g class="bulb bulb--pine"><rect x="672" y="11" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="675" cy="20" rx="4.5" ry="6.5" fill="#238a55"/></g>
+        <g class="bulb bulb--gold"><rect x="747" y="5" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="750" cy="14" rx="4.5" ry="6.5" fill="#f3c14b"/></g>
+        <g class="bulb bulb--red"><rect x="822" y="11" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="825" cy="20" rx="4.5" ry="6.5" fill="#d9323c"/></g>
+        <g class="bulb bulb--pine"><rect x="897" y="5" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="900" cy="14" rx="4.5" ry="6.5" fill="#238a55"/></g>
+        <g class="bulb bulb--gold"><rect x="972" y="11" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="975" cy="20" rx="4.5" ry="6.5" fill="#f3c14b"/></g>
+        <g class="bulb bulb--red"><rect x="1047" y="5" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="1050" cy="14" rx="4.5" ry="6.5" fill="#d9323c"/></g>
+        <g class="bulb bulb--pine"><rect x="1122" y="11" width="6" height="4" rx="1" fill="#185137"/><ellipse cx="1125" cy="20" rx="4.5" ry="6.5" fill="#238a55"/></g>
+      </svg>
+    </div>
+  </div>
 
   <header class="site-header">
     <div class="wrap site-header__inner">
       <a class="brand" href="#inicio">
-        <strong>Aprix</strong>
-        <small>Smart EV Power · Colombia</small>
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32">
+            <rect width="32" height="32" rx="8" fill="#8f1d24"/>
+            <rect x="5" y="6" width="22" height="15" rx="4.5" fill="#231c1a"/>
+            <rect x="8" y="8.5" width="16" height="10" rx="2" fill="#f6e7c4"/>
+            <rect x="11.5" y="21" width="2.4" height="5.5" rx="1.2" fill="#e8d6b3"/>
+            <rect x="18.1" y="21" width="2.4" height="5.5" rx="1.2" fill="#e8d6b3"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>Aprix</strong>
+          <small>Smart EV Power · Colombia</small>
+        </span>
       </a>
+
+      <nav class="site-nav" aria-label="Secciones de la página">
+        <a href="#beneficios">Beneficios</a>
+        <a href="#galeria">Fotos</a>
+        <a href="#especificaciones">Medidas</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#video-completo">Video completo</a>
+      </nav>
+
+      <span class="header-badge">
+        <svg width="16" height="16" viewBox="0 0 32 32" aria-hidden="true">
+          <path fill="#b8232d" d="M6 15c1.5-8 8-11 15-9 3.5 1 6 4 6.5 7.5-3.5-2-6.5-1-9 1.5H6z"/>
+          <rect x="4" y="14" width="21" height="4.5" rx="2.2" fill="#ffffff" stroke="#e2d5c4" stroke-width="0.9"/>
+          <circle cx="27.5" cy="14" r="3.2" fill="#ffffff" stroke="#e2d5c4" stroke-width="0.9"/>
+          <circle cx="14.5" cy="21" r="6" fill="#ffd9be"/>
+          <path fill="#ffffff" d="M8.5 21.5c1 4.5 3.5 6.8 6 6.8s5-2.3 6-6.8c-2 1.2-4 1.5-6 1.5s-4-.3-6-1.5z"/>
+          <circle cx="12.5" cy="20" r="0.9" fill="#2a1d19"/>
+          <circle cx="16.5" cy="20" r="0.9" fill="#2a1d19"/>
+          <circle cx="14.5" cy="21.5" r="1.2" fill="#d9534f"/>
+        </svg>
+        Navidad · 50%
+      </span>
     </div>
   </header>
 
   <main id="contenido">
-    <section class="hero" id="inicio">
-      <div class="wrap hero__top">
-        <video class="hero-video" autoplay muted loop playsinline webkit-playsinline preload="auto" width="1080" height="1920" poster="assets/media/00-hero-Car_seat_headrest_tablet_display_20260921164400.jpeg" aria-label="Video corto del cabecero Aprix con tablet.">
-          <source src="assets/media/video-corto-aprix.mp4" type="video/mp4">
-        </video>
-        <p class="navidad"><span aria-hidden="true">✦ </span>Navidad</p>
-        <h1>Cabecero con tablet integrada</h1>
-        <p class="envio">Envío gratis a todo Bogotá. Envíos a otros lugares por cotizar.</p>
-        <p class="solo-par">Solo vendemos el par. 2 por el precio de 1.</p>
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__snowflakes" aria-hidden="true">
+        <svg class="decor-flake decor-flake--1" viewBox="0 0 64 64">
+          <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <line x1="32" y1="6" x2="32" y2="58"/>
+            <line x1="9.5" y1="19" x2="54.5" y2="45"/>
+            <line x1="54.5" y1="19" x2="9.5" y2="45"/>
+            <polyline points="26,13 32,18 38,13"/>
+            <polyline points="26,51 32,46 38,51"/>
+            <polyline points="14,27 21,25 18,18"/>
+            <polyline points="50,37 43,39 46,46"/>
+            <polyline points="46,18 43,25 50,27"/>
+            <polyline points="18,46 21,39 14,37"/>
+          </g>
+        </svg>
+        <svg class="decor-flake decor-flake--2" viewBox="0 0 64 64">
+          <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <line x1="32" y1="6" x2="32" y2="58"/>
+            <line x1="9.5" y1="19" x2="54.5" y2="45"/>
+            <line x1="54.5" y1="19" x2="9.5" y2="45"/>
+            <polyline points="26,13 32,18 38,13"/>
+            <polyline points="26,51 32,46 38,51"/>
+          </g>
+        </svg>
       </div>
-    </section>
 
-    <section class="pair-block" id="en-el-carro" aria-labelledby="en-el-carro-titulo">
-      <div class="wrap pair">
-        <img src="assets/media/00-hero-Car_seat_headrest_tablet_display_20260921164400.jpeg" width="896" height="1200" alt="Cabecero Aprix con tablet integrada, instalado en un vehículo.">
-        <div class="pair__copy">
-          <h2 id="en-el-carro-titulo">En el carro</h2>
-          <p>Pantalla HD de 10,1 pulgadas, Android 8.1 Oreo y patas completamente ajustables.</p>
+      <div class="wrap hero__grid">
+        <div class="hero__media">
+          <div class="video-frame">
+            <video
+              class="hero-video"
+              autoplay
+              muted
+              loop
+              playsinline
+              webkit-playsinline
+              preload="auto"
+              width="1080"
+              height="1920"
+              poster="assets/media/00-hero-Car_seat_headrest_tablet_display_20260921164400.jpeg"
+              aria-label="Video corto del cabecero Aprix con tablet integrada."
+            >
+              <source src="assets/media/video-corto-aprix.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+            </video>
+          </div>
+          <p class="hero__media-note">Video corto · <a href="#video-completo">Ver video explicativo completo ↓</a></p>
+        </div>
+
+        <div class="hero__content">
+          <div class="hero__festive-row">
+            <div class="santa-medallion" aria-hidden="true">
+              <svg width="54" height="54" viewBox="0 0 64 64">
+                <circle cx="32" cy="32" r="30" fill="#fdf0f0" stroke="#d4a443" stroke-width="2"/>
+                <path fill="#a31c24" d="M15 28c2-13 12-19 25-17 7 1 12 7 13 13-5-4-10-3-14 2H15z"/>
+                <circle cx="52.5" cy="24.5" r="4.5" fill="#ffffff" stroke="#e4d6c4" stroke-width="1.2"/>
+                <rect x="13" y="25" width="33" height="7" rx="3.5" fill="#ffffff" stroke="#e4d6c4" stroke-width="1.2"/>
+                <circle cx="29.5" cy="37" r="11.5" fill="#ffd9be"/>
+                <circle cx="21.5" cy="38.5" r="2.2" fill="#f6a79f" opacity="0.65"/>
+                <circle cx="37.5" cy="38.5" r="2.2" fill="#f6a79f" opacity="0.65"/>
+                <circle cx="25.5" cy="35" r="1.5" fill="#231916"/>
+                <circle cx="33.5" cy="35" r="1.5" fill="#231916"/>
+                <path fill="#ffffff" d="M17.5 38.5c1.6 9.8 6.4 14.5 12 14.5s10.4-4.7 12-14.5c-3.5 2.4-7.5 3.3-12 3.3s-8.5-.9-12-3.3z"/>
+                <path fill="#ffffff" stroke="#e8ddd0" stroke-width="0.8" d="M29.5 39.5c-2.5 0-5.4 1.2-6.8 3.2 2.4 1.1 5 .6 6.8-.9 1.8 1.5 4.4 2 6.8.9-1.4-2-4.3-3.2-6.8-3.2z"/>
+                <circle cx="29.5" cy="38.2" r="2.3" fill="#c9363d"/>
+              </svg>
+            </div>
+            <div>
+              <div class="hero__eyebrow">
+                <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="currentColor" d="M12 1.5l2.7 7.8L22.5 12l-7.8 2.7L12 22.5l-2.7-7.8L1.5 12l7.8-2.7L12 1.5z"/>
+                </svg>
+                <span>Navidad Aprix · 2 por el precio de 1</span>
+              </div>
+              <h1 id="hero-titulo">Cabecero con tablet integrada Aprix</h1>
+            </div>
+          </div>
+
+          <p class="hero__lead">Dos pantallas HD de 10,1 pulgadas con Android 8.1 Oreo para equipar los dos puestos de atrás en esta temporada de Navidad.</p>
+
+          <div class="offer-card" aria-label="Oferta del par de cabeceros">
+            <svg class="offer-card__bells" width="54" height="54" viewBox="0 0 64 64" aria-hidden="true">
+              <path fill="#185137" d="M22 14c-6-4-12-2-15 4 6 2 11 1 15-4z"/>
+              <path fill="#185137" d="M42 14c6-4 12-2 15 4-6 2-11 1-15-4z"/>
+              <path fill="#d4a443" stroke="#996b17" stroke-width="1.5" d="M26 20c-6 2-10 9-11 18l-3 5 18 6 2-5c2-7 1-15-2-21l-4-3z"/>
+              <path fill="#e7be5d" stroke="#996b17" stroke-width="1.5" d="M38 20c6 2 10 9 11 18l3 5-18 6-2-5c-2-7-1-15 2-21l4-3z"/>
+              <circle cx="21" cy="48" r="3" fill="#996b17"/>
+              <circle cx="43" cy="48" r="3" fill="#996b17"/>
+              <path fill="#b8232d" d="M32 14c-4-5-11-5-12 0 1 4 7 4 12 2 5 2 11 2 12-2-1-5-8-5-12 0z"/>
+              <circle cx="32" cy="16" r="3.5" fill="#8f1d24"/>
+            </svg>
+
+            <div class="offer-card__top">
+              <span class="offer-card__tag">Promoción del 50%</span>
+              <span class="offer-card__pair">Solo vendemos el par (2 unidades)</span>
+            </div>
+
+            <div class="offer-card__prices">
+              <p class="offer-card__old">Antes <s>$959.800</s></p>
+              <p class="offer-card__now">
+                <span class="offer-card__label">Ahora</span>
+                <strong>$479.900</strong>
+                <span class="offer-card__unit">las dos</span>
+              </p>
+            </div>
+
+            <p class="offer-card__save">
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12 2l2.4 5.8L20.7 8.4l-4.8 4.1 1.5 6.1L12 15.3 6.6 18.6l1.5-6.1-4.8-4.1 6.3-.6L12 2z"/>
+              </svg>
+              <span>2 por el precio de 1 · <strong>Ahorro $479.900</strong></span>
+            </p>
+          </div>
+
+          <div class="shipping-box">
+            <span class="shipping-box__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 17h4V5H2v12h3"/>
+                <path d="M14 9h4l4 4v4h-3"/>
+                <circle cx="7.5" cy="17.5" r="2.5"/>
+                <circle cx="17.5" cy="17.5" r="2.5"/>
+              </svg>
+            </span>
+            <p><strong>Envío gratis a todo Bogotá.</strong> Envíos a otros lugares por cotizar.</p>
+          </div>
+
+          <ul class="hero-highlights">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Pantalla HD de 10,1 pulgadas y Android 8.1 Oreo</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Patas ajustables de 12 cm a 19 cm</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Guaya de seguridad y certificación UL94-V0</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Atención directa con Santiago Asesor · Smart EV Power</span>
+            </li>
+          </ul>
+
+          <div class="hero__actions">
+            <a class="btn btn-wa btn-wa--lg" href="https://wa.me/573208806335?text=Hola%20Santiago%2C%20quiero%20el%20par%20de%20cabeceros%20con%20tablet%2C%20cantidad%202%2C%20por%20%24479.900.%20Mi%20carro%20es%20____%20y%20mi%20ciudad%20es%20____." target="_blank" rel="noopener noreferrer">
+              <svg class="wa-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.25.7-1.45 1.33-2 1.42-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.93-4.3-5.08-4.5-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.66 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/>
+              </svg>
+              <span>Pedir el par por WhatsApp</span>
+              <span class="sr-only"> al 320 880 6335. Se abre en una pestaña nueva.</span>
+            </a>
+            <a class="btn btn-outline" href="#video-completo">Ver video completo</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="pair-block" id="comodidad" aria-labelledby="comodidad-titulo">
-      <div class="wrap pair">
-        <img src="assets/media/02-calidad-comodidad.jpeg" width="896" height="1200" alt="Cojín del cabecero Aprix, de apoyo cómodo para viajes largos.">
-        <div class="pair__copy">
-          <h2 id="comodidad-titulo">Calidad y comodidad</h2>
-          <p>Cojín de alta calidad, con excelente apoyo para la cabeza en viajes largos.</p>
+    <section class="section section--tinted" id="beneficios" aria-labelledby="beneficios-titulo">
+      <div class="wrap">
+        <div class="section-head section-head--with-art">
+          <div>
+            <p class="eyebrow">
+              <svg class="holly-inline" width="18" height="14" viewBox="0 0 28 20" aria-hidden="true">
+                <path fill="#185137" d="M13 10C9 4 3 4 1 10c4 3 9 3 12 0z"/>
+                <path fill="#185137" d="M15 10c4-6 10-6 12 0-4 3-9 3-12 0z"/>
+                <circle cx="14" cy="11" r="2.6" fill="#b8232d"/>
+                <circle cx="11.5" cy="13.5" r="2" fill="#8f1d24"/>
+                <circle cx="16.5" cy="13.5" r="2" fill="#8f1d24"/>
+              </svg>
+              Por qué elegir el par Aprix
+            </p>
+            <h2 id="beneficios-titulo">Pensado para viajes más cómodos en los dos puestos de atrás</h2>
+          </div>
+
+          <div class="festive-stocking" aria-hidden="true">
+            <svg width="56" height="56" viewBox="0 0 64 64">
+              <path fill="#185137" d="M35 6c5-2 11 0 13 5-5 1-10-1-13-5z"/>
+              <path fill="#b8232d" d="M22 14h20v22c0 3 2 5 5 6l4 2c5 2 6 8 3 12-3 5-10 6-15 3l-15-8c-5-3-7-8-6-13l4-24z"/>
+              <path fill="#d4a443" d="M19 36c4 1 8 0 11-2-1 5-4 8-9 9l-2-7z" opacity="0.9"/>
+              <path fill="#d4a443" d="M47 42c4 2 5 7 2 11-2 3-6 4-9 3 3-4 5-9 7-14z" opacity="0.9"/>
+              <rect x="19" y="10" width="26" height="9" rx="4" fill="#ffffff" stroke="#e4d6c4" stroke-width="1.4"/>
+              <circle cx="32" cy="28" r="2" fill="#f7e2a8"/>
+              <circle cx="27" cy="33" r="1.5" fill="#f7e2a8"/>
+              <circle cx="36" cy="34" r="1.5" fill="#f7e2a8"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <span class="benefit-card__icon benefit-card__icon--red" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="9" height="12" rx="2"/>
+                <rect x="13" y="8" width="9" height="12" rx="2"/>
+              </svg>
+            </span>
+            <h3>2 por el precio de 1</h3>
+            <p>Solo vendemos el par para equipar ambos respaldos. Antes $959.800, ahora $479.900 las dos (ahorro $479.900).</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="benefit-card__icon benefit-card__icon--gold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="14" rx="2.5"/>
+                <path d="M8 21h8"/>
+                <path d="M12 18v3"/>
+              </svg>
+            </span>
+            <h3>Pantalla HD de 10,1 pulgadas</h3>
+            <p>Buena claridad de imagen y sistema Android 8.1 Oreo con conexión a internet. No es un equipo de juego de alta gama.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="benefit-card__icon benefit-card__icon--pine" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 4v16"/>
+                <path d="M17 4v16"/>
+                <path d="M7 12h10"/>
+                <path d="M10 9l-3 3 3 3"/>
+                <path d="M14 9l3 3-3 3"/>
+              </svg>
+            </span>
+            <h3>Ajuste de 12 cm a 19 cm</h3>
+            <p>Patas completamente ajustables para adaptarse a los postes del vehículo y conexión directa a accesorios o batería.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="benefit-card__icon benefit-card__icon--dark" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <polyline points="9 12 11 14 15 10"/>
+              </svg>
+            </span>
+            <h3>Comodidad y seguridad</h3>
+            <p>Cojín de alta calidad para apoyar la cabeza en viajes largos, con guaya de seguridad y certificación UL94-V0.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="pair-block pair-block--flip" id="ajuste" aria-labelledby="ajuste-titulo">
-      <div class="wrap pair">
-        <img class="diagram" src="assets/media/03-ajuste-universal.jpeg" width="896" height="1200" alt="Esquema de las patas ajustables del cabecero Aprix, de 12 cm a 19 cm.">
-        <div class="pair__copy">
-          <h2 id="ajuste-titulo">Adaptable a cualquier vehículo</h2>
-          <p>Patas completamente ajustables. El ajuste va de 12 cm a 19 cm.</p>
+    <section class="section" id="galeria" aria-labelledby="galeria-titulo">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">
+            <svg class="holly-inline" width="18" height="14" viewBox="0 0 28 20" aria-hidden="true">
+              <path fill="#185137" d="M13 10C9 4 3 4 1 10c4 3 9 3 12 0z"/>
+              <path fill="#185137" d="M15 10c4-6 10-6 12 0-4 3-9 3-12 0z"/>
+              <circle cx="14" cy="11" r="2.6" fill="#b8232d"/>
+              <circle cx="11.5" cy="13.5" r="2" fill="#8f1d24"/>
+              <circle cx="16.5" cy="13.5" r="2" fill="#8f1d24"/>
+            </svg>
+            Galería real del producto
+          </p>
+          <h2 id="galeria-titulo">Conoce el cabecero Aprix desde todos los ángulos</h2>
+          <p class="section-head__sub">Acabado acolchado, pantalla HD de 10,1 pulgadas y diseño limpio para el interior de tu carro.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="photo-card">
+            <div class="photo-card__media photo-card__media--warm">
+              <img
+                src="assets/media/00-hero-Car_seat_headrest_tablet_display_20260921164400.jpeg"
+                width="896"
+                height="1200"
+                loading="lazy"
+                decoding="async"
+                alt="Cabecero Aprix con tablet integrada, instalado en el asiento de un vehículo."
+              >
+            </div>
+            <div class="photo-card__body">
+              <span class="photo-card__tag">En el carro</span>
+              <h3>Instalado en el asiento</h3>
+              <p>Se integra directamente en el lugar del apoyacabezas, con pantalla HD de 10,1 pulgadas a la vista de quienes viajan atrás.</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="photo-card__media photo-card__media--studio">
+              <img
+                src="assets/media/05-producto-pelicula.jpeg"
+                width="896"
+                height="1200"
+                loading="lazy"
+                decoding="async"
+                alt="Pantalla HD de 10,1 pulgadas del cabecero Aprix mostrando un video."
+              >
+            </div>
+            <div class="photo-card__body">
+              <span class="photo-card__tag">Imagen clara</span>
+              <h3>Pantalla de 10,1 pulgadas HD</h3>
+              <p>Resolución HD y Android 8.1 Oreo para disfrutar contenido con claridad en cada recorrido.</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="photo-card__media photo-card__media--studio">
+              <img
+                src="assets/media/01-producto-apps.jpeg"
+                width="896"
+                height="1200"
+                loading="lazy"
+                decoding="async"
+                alt="Pantalla del cabecero Aprix con sistema Android 8.1 Oreo en vista de estudio."
+              >
+            </div>
+            <div class="photo-card__body">
+              <span class="photo-card__tag">Sistema</span>
+              <h3>Android 8.1 Oreo con internet</h3>
+              <p>Se puede conectar a internet para entretenimiento a bordo. No es un equipo de juego de alta gama.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="gallery-feature-row">
+          <article class="feature-card">
+            <div class="feature-card__media feature-card__media--studio">
+              <img
+                src="assets/media/02-calidad-comodidad.jpeg"
+                width="896"
+                height="1200"
+                loading="lazy"
+                decoding="async"
+                alt="Primer plano del cojín acolchado del cabecero Aprix."
+              >
+            </div>
+            <div class="feature-card__body">
+              <span class="photo-card__tag">Acabado</span>
+              <h3>Calidad y comodidad</h3>
+              <p>Cojín acolchado de alta calidad con excelente apoyo para la cabeza, pensado para mantener la comodidad en viajes largos.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-card__media feature-card__media--warm">
+              <img
+                src="assets/media/04-familia-viaje.jpeg"
+                width="896"
+                height="1200"
+                loading="lazy"
+                decoding="async"
+                alt="Conductor y pasajero en el puesto de atrás durante un viaje en carro."
+              >
+            </div>
+            <div class="feature-card__body">
+              <span class="photo-card__tag">El par completo</span>
+              <h3>Para los pasajeros de atrás</h3>
+              <p>Las dos pantallas van en los puestos traseros. Con el 50% de descuento te llevas el par por $479.900 en lugar de $959.800.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="pair-block" id="pantalla" aria-labelledby="pantalla-titulo">
-      <div class="wrap pair">
-        <img src="assets/media/01-producto-apps.jpeg" width="896" height="1200" alt="Pantalla del cabecero Aprix con Android 8.1, fotografiada en un estudio.">
-        <div class="pair__copy">
-          <h2 id="pantalla-titulo">Pantalla con Android 8.1</h2>
-          <p>Pantalla HD de 10,1 pulgadas y Android 8.1 Oreo. Se puede conectar a internet. No es un equipo de juego de alta gama.</p>
+    <section class="section section--tinted" id="especificaciones" aria-labelledby="specs-titulo">
+      <div class="wrap specs-layout">
+        <div class="specs-diagram">
+          <img
+            src="assets/media/03-ajuste-universal.jpeg"
+            width="896"
+            height="1200"
+            loading="lazy"
+            decoding="async"
+            alt="Esquema del sistema universal de ajuste de anchura de postes del cabecero Aprix, desde 12 cm hasta 19 cm."
+          >
+        </div>
+
+        <div class="specs-panel">
+          <p class="eyebrow">
+            <svg class="holly-inline" width="18" height="14" viewBox="0 0 28 20" aria-hidden="true">
+              <path fill="#185137" d="M13 10C9 4 3 4 1 10c4 3 9 3 12 0z"/>
+              <path fill="#185137" d="M15 10c4-6 10-6 12 0-4 3-9 3-12 0z"/>
+              <circle cx="14" cy="11" r="2.6" fill="#b8232d"/>
+              <circle cx="11.5" cy="13.5" r="2" fill="#8f1d24"/>
+              <circle cx="16.5" cy="13.5" r="2" fill="#8f1d24"/>
+            </svg>
+            Ajuste universal y ficha real
+          </p>
+          <h2 id="specs-titulo">Adaptable a tu vehículo y con medidas claras</h2>
+          <p class="specs-panel__intro">Sus patas son completamente ajustables entre <strong>12 cm y 19 cm</strong>, para encajar en los postes del asiento del carro.</p>
+
+          <dl class="specs-list">
+            <div class="specs-list__row">
+              <dt>Presentación</dt>
+              <dd>Par de cabeceros con tablet integrada (2 unidades; solo vendemos el par)</dd>
+            </div>
+            <div class="specs-list__row">
+              <dt>Pantalla</dt>
+              <dd>10,1 pulgadas con resolución HD</dd>
+            </div>
+            <div class="specs-list__row">
+              <dt>Sistema</dt>
+              <dd>Android 8.1 Oreo, con conexión a internet (no es un equipo de juego de alta gama)</dd>
+            </div>
+            <div class="specs-list__row">
+              <dt>Ajuste de patas</dt>
+              <dd>Completamente ajustables, rango de 12 cm a 19 cm</dd>
+            </div>
+            <div class="specs-list__row">
+              <dt>Seguridad</dt>
+              <dd>Guaya de seguridad incluida y certificación de resistencia a la llama UL94-V0</dd>
+            </div>
+            <div class="specs-list__row">
+              <dt>Alimentación</dt>
+              <dd>Conexión directa a la corriente de accesorios del vehículo o a la batería</dd>
+            </div>
+            <div class="specs-list__row">
+              <dt>Envío</dt>
+              <dd>Envío gratis a todo Bogotá. Envíos a otros lugares por cotizar.</dd>
+            </div>
+          </dl>
+
+          <div class="specs-offer-strip">
+            <svg class="specs-offer-strip__art" width="44" height="44" viewBox="0 0 64 64" aria-hidden="true">
+              <path fill="#e7be5d" d="M22 14h20v22c0 3 2 5 5 6l4 2c5 2 6 8 3 12-3 5-10 6-15 3l-15-8c-5-3-7-8-6-13l4-24z"/>
+              <rect x="19" y="10" width="26" height="9" rx="4" fill="#ffffff"/>
+              <path fill="#185137" d="M26 25l6 4 6-4-2 7 5 4h-6l-3 6-3-6h-6l5-4-2-7z" opacity="0.28"/>
+            </svg>
+            <div>
+              <span class="specs-offer-strip__promo">Navidad · Promoción del 50% (2 por el precio de 1)</span>
+              <p class="specs-offer-strip__price"><s>$959.800</s> <strong>$479.900</strong> <span>las dos · Ahorro $479.900</span></p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="pair-block pair-block--flip" id="viaje" aria-labelledby="viaje-titulo">
-      <div class="wrap pair">
-        <img src="assets/media/04-familia-viaje.jpeg" width="896" height="1200" alt="Pasajeros en el puesto de atrás de un vehículo.">
-        <div class="pair__copy">
-          <h2 id="viaje-titulo">Para los pasajeros de atrás</h2>
-          <p>Las dos pantallas van atrás. 2 por el precio de 1: antes $959.800, ahora $479.900 las dos.</p>
+    <section class="section" id="preguntas" aria-labelledby="faq-titulo">
+      <div class="wrap faq-layout">
+        <div class="faq-aside">
+          <p class="eyebrow">
+            <svg class="holly-inline" width="18" height="14" viewBox="0 0 28 20" aria-hidden="true">
+              <path fill="#185137" d="M13 10C9 4 3 4 1 10c4 3 9 3 12 0z"/>
+              <path fill="#185137" d="M15 10c4-6 10-6 12 0-4 3-9 3-12 0z"/>
+              <circle cx="14" cy="11" r="2.6" fill="#b8232d"/>
+              <circle cx="11.5" cy="13.5" r="2" fill="#8f1d24"/>
+              <circle cx="16.5" cy="13.5" r="2" fill="#8f1d24"/>
+            </svg>
+            Preguntas frecuentes
+          </p>
+          <h2 id="faq-titulo">Resuelve tus dudas antes de pedir</h2>
+          <p class="faq-aside__copy">Si quieres confirmar tu vehículo o cotizar envío fuera de Bogotá, escribe directamente por WhatsApp a <strong>Santiago Asesor</strong>, de Smart EV Power.</p>
+
+          <div class="faq-contact-card">
+            <div class="faq-contact-card__head">
+              <div>
+                <p class="faq-contact-card__title">Atención directa en Colombia</p>
+                <p class="faq-contact-card__phone">WhatsApp: <strong>320 880 6335</strong></p>
+              </div>
+              <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true">
+                <path fill="#185137" d="M22 14c-6-4-12-2-15 4 6 2 11 1 15-4z"/>
+                <path fill="#185137" d="M42 14c6-4 12-2 15 4-6 2-11 1-15-4z"/>
+                <path fill="#d4a443" stroke="#996b17" stroke-width="1.5" d="M26 20c-6 2-10 9-11 18l-3 5 18 6 2-5c2-7 1-15-2-21l-4-3z"/>
+                <path fill="#e7be5d" stroke="#996b17" stroke-width="1.5" d="M38 20c6 2 10 9 11 18l3 5-18 6-2-5c-2-7-1-15 2-21l4-3z"/>
+                <path fill="#b8232d" d="M32 14c-4-5-11-5-12 0 1 4 7 4 12 2 5 2 11 2 12-2-1-5-8-5-12 0z"/>
+              </svg>
+            </div>
+            <p class="faq-contact-card__note">Envío gratis a todo Bogotá. Envíos a otros lugares por cotizar.</p>
+            <a class="btn btn-wa" href="https://wa.me/573208806335?text=Hola%20Santiago%2C%20quiero%20el%20par%20de%20cabeceros%20con%20tablet%2C%20cantidad%202%2C%20por%20%24479.900.%20Mi%20carro%20es%20____%20y%20mi%20ciudad%20es%20____." target="_blank" rel="noopener noreferrer">
+              <svg class="wa-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.25.7-1.45 1.33-2 1.42-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.93-4.3-5.08-4.5-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.66 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/>
+              </svg>
+              <span>Escribir a Santiago</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>¿Sirve en cualquier carro?</summary>
+            <p>Sí. Las patas son completamente ajustables y el cabecero se adapta a cualquier vehículo. El ajuste va de 12 cm a 19 cm.</p>
+          </details>
+
+          <details>
+            <summary>¿Qué pantalla y sistema tiene?</summary>
+            <p>Pantalla de 10,1 pulgadas con resolución HD y Android 8.1 Oreo. Se puede conectar a internet. No es un equipo de juego de alta gama.</p>
+          </details>
+
+          <details>
+            <summary>¿Qué seguridad incluye?</summary>
+            <p>Incluye guaya de seguridad y certificación de resistencia a la llama UL94-V0.</p>
+          </details>
+
+          <details>
+            <summary>¿De dónde toma la corriente?</summary>
+            <p>Se conecta directamente a la corriente de accesorios del vehículo o a la batería, como cualquier otro accesorio. Funciona así en cualquier vehículo.</p>
+          </details>
+
+          <details>
+            <summary>¿Cuánto cuesta y puedo comprar solo uno?</summary>
+            <p>Solo vendemos el par (2 por el precio de 1). Antes $959.800. Ahora $479.900 las dos. Ahorro $479.900. No se vende una unidad individual.</p>
+          </details>
+
+          <details>
+            <summary>¿Cómo funciona el envío y cómo hago el pedido?</summary>
+            <p>Envío gratis a todo Bogotá. Envíos a otros lugares por cotizar. Para comprar, toca «Pedir ahora» y escribe por WhatsApp al 320 880 6335, a Santiago Asesor, de Smart EV Power. En el mensaje van tu carro y tu ciudad.</p>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="pair-block" id="video" aria-labelledby="video-titulo">
-      <div class="wrap pair">
-        <img src="assets/media/05-producto-pelicula.jpeg" width="896" height="1200" alt="Pantalla HD de 10,1 pulgadas del cabecero Aprix, con un video en reproducción.">
-        <div class="pair__copy">
-          <h2 id="video-titulo">Pantalla de 10,1 pulgadas HD</h2>
-          <p>Resolución HD y Android 8.1 Oreo, para ver con claridad. El par sale en $479.900.</p>
+    <section class="section section--video" id="video-completo" aria-labelledby="video-completo-titulo">
+      <div class="wrap">
+        <div class="video-showcase">
+          <div class="video-showcase__ornaments" aria-hidden="true">
+            <svg width="46" height="46" viewBox="0 0 64 64">
+              <path fill="#185137" d="M32 6l12 18h-7l11 16h-8l10 14H14l10-14h-8l11-16h-7L32 6z"/>
+              <rect x="28" y="54" width="8" height="6" rx="1.5" fill="#7c4b23"/>
+              <path fill="#f3c14b" d="M32 2l2 5 5 .5-3.8 3.2 1.2 4.8L32 13l-4.4 2.5 1.2-4.8L25 7.5l5-.5 2-5z"/>
+              <circle cx="29" cy="27" r="2.2" fill="#d9323c"/>
+              <circle cx="36" cy="36" r="2.2" fill="#f3c14b"/>
+              <circle cx="26" cy="45" r="2.2" fill="#f3c14b"/>
+              <circle cx="38" cy="47" r="2.2" fill="#d9323c"/>
+            </svg>
+          </div>
+
+          <div class="section-head section-head--center">
+            <p class="eyebrow">Recorrido detallado</p>
+            <h2 id="video-completo-titulo">Video explicativo completo</h2>
+            <p class="section-head__sub">Mira el cabecero Aprix con calma antes de hacer tu pedido. Oprime reproducir cuando quieras verlo.</p>
+          </div>
+
+          <div class="video-showcase__player">
+            <video
+              class="full-video"
+              controls
+              playsinline
+              webkit-playsinline
+              preload="metadata"
+              width="1080"
+              height="1920"
+              poster="assets/media/05-producto-pelicula.jpeg"
+              aria-label="Video explicativo completo del cabecero con tablet Aprix."
+            >
+              <source src="assets/media/video-completo-aprix.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+            </video>
+          </div>
+
+          <p class="video-showcase__caption">Solo vendemos el par · Antes <s>$959.800</s> · <strong>Ahora $479.900 las dos</strong> · Envío gratis a todo Bogotá.</p>
         </div>
-      </div>
-    </section>
-
-    <section class="faq" id="preguntas" aria-labelledby="faq-titulo">
-      <div class="wrap faq__inner">
-        <h2 id="faq-titulo">Preguntas</h2>
-        <details>
-          <summary>¿Sirve en cualquier carro?</summary>
-          <p>Sí. Las patas son completamente ajustables y el cabecero se adapta a cualquier vehículo. El ajuste va de 12 cm a 19 cm.</p>
-        </details>
-        <details>
-          <summary>¿Qué pantalla y sistema tiene?</summary>
-          <p>Pantalla de 10,1 pulgadas con resolución HD y Android 8.1 Oreo. Se puede conectar a internet. No es un equipo de juego de alta gama.</p>
-        </details>
-        <details>
-          <summary>¿Qué seguridad incluye?</summary>
-          <p>Incluye guaya de seguridad y certificación de resistencia a la llama UL94-V0.</p>
-        </details>
-        <details>
-          <summary>¿De dónde toma la corriente?</summary>
-          <p>Se conecta directamente a la corriente de accesorios del vehículo o a la batería, como cualquier otro accesorio. Funciona así en cualquier vehículo.</p>
-        </details>
-        <details>
-          <summary>¿Cuánto cuesta?</summary>
-          <p>Solo vendemos el par. 2 por el precio de 1. Antes $959.800. Ahora $479.900 las dos. Ahorro $479.900. Para comprar, escribe por WhatsApp al 320 880 6335, a Santiago Asesor, de Smart EV Power. En el mensaje van el carro y la ciudad.</p>
-        </details>
-      </div>
-    </section>
-
-    <section class="video-completo" id="video-completo" aria-labelledby="video-completo-titulo">
-      <div class="wrap video-completo__inner">
-        <h2 id="video-completo-titulo">Video completo</h2>
-        <video controls playsinline webkit-playsinline preload="metadata" width="1080" height="1920" poster="assets/media/00-hero-Car_seat_headrest_tablet_display_20260921164400.jpeg" aria-label="Video completo del cabecero Aprix.">
-          <source src="assets/media/video-completo-aprix.mp4" type="video/mp4">
-        </video>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p><strong>Aprix</strong> · Smart EV Power · Santiago Asesor · Colombia</p>
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__garland" aria-hidden="true">
+        <svg width="110" height="22" viewBox="0 0 110 22">
+          <path fill="none" stroke="#185137" stroke-width="2" stroke-linecap="round" d="M6 12c16-6 32-6 49 0 17-6 33-6 49 0"/>
+          <circle cx="55" cy="11" r="4" fill="#b8232d"/>
+          <circle cx="49" cy="13" r="3" fill="#8f1d24"/>
+          <circle cx="61" cy="13" r="3" fill="#8f1d24"/>
+          <circle cx="24" cy="9" r="2.4" fill="#d4a443"/>
+          <circle cx="86" cy="9" r="2.4" fill="#d4a443"/>
+        </svg>
+      </div>
+      <p class="site-footer__brand"><strong>Aprix</strong> · Smart EV Power · Santiago Asesor · Colombia</p>
+      <p class="site-footer__meta">Envío gratis a todo Bogotá · Envíos a otros lugares por cotizar · WhatsApp 320 880 6335</p>
     </div>
   </footer>
 
-  <div class="barra-pedido">
-    <div class="barra-pedido__oferta">
-      <p class="barra-pedido__promo"><span aria-hidden="true">✦ </span>Promoción del 50%</p>
-      <p class="barra-pedido__precios">
-        <s>Antes $959.800</s>
-        <strong>Ahora $479.900</strong>
-      </p>
+  <aside class="barra-pedido" aria-label="Resumen de la promoción y botón de pedido">
+    <div class="barra-pedido__inner">
+      <div class="barra-pedido__oferta">
+        <p class="barra-pedido__promo">
+          <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12 1.5l2.7 7.8L22.5 12l-7.8 2.7L12 22.5l-2.7-7.8L1.5 12l7.8-2.7L12 1.5z"/>
+          </svg>
+          <span>Promoción del 50%</span>
+          <span class="barra-pedido__pair">· Solo el par (2x1)</span>
+        </p>
+        <p class="barra-pedido__precios">
+          <s>Antes $959.800</s>
+          <strong>Ahora $479.900</strong>
+          <span class="barra-pedido__unit">las dos</span>
+        </p>
+      </div>
+      <a class="btn btn-wa barra-pedido__cta" href="https://wa.me/573208806335?text=Hola%20Santiago%2C%20quiero%20el%20par%20de%20cabeceros%20con%20tablet%2C%20cantidad%202%2C%20por%20%24479.900.%20Mi%20carro%20es%20____%20y%20mi%20ciudad%20es%20____." target="_blank" rel="noopener noreferrer">
+        <svg class="wa-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.25.7-1.45 1.33-2 1.42-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.93-4.3-5.08-4.5-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.66 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/>
+        </svg>
+        <span>Pedir ahora</span>
+        <span class="sr-only"> por WhatsApp, al 320 880 6335. Se abre en una pestaña nueva.</span>
+      </a>
     </div>
-    <a class="btn btn-wa" href="https://wa.me/573208806335?text=Hola%20Santiago%2C%20quiero%20el%20par%20de%20cabeceros%20con%20tablet%2C%20cantidad%202%2C%20por%20%24479.900.%20Mi%20carro%20es%20____%20y%20mi%20ciudad%20es%20____." target="_blank" rel="noopener noreferrer">
-      Pedir ahora
-      <span class="sr-only"> por WhatsApp, al 320 880 6335. Se abre en una pestaña nueva.</span>
-    </a>
-  </div>
+  </aside>
+
+  <script src="js/snow.js" defer></script>
 </body>
 </html>
