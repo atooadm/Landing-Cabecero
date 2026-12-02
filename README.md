@@ -16,7 +16,7 @@ Abre [http://localhost:8080](http://localhost:8080).
 
 ## WhatsApp
 
-Número: **320 880 6335** (`573208806335` en el enlace).
+Número: **320 874 7279** (`573208747279` en el enlace).
 
 El mensaje que se abre pide el par (cantidad 2), el carro y la ciudad:
 
@@ -58,6 +58,6 @@ GitHub la confirma arriba en esa pantalla. La primera vez puede tardar un minuto
 
 ## Qué no incluye
 
-- Garantía, días de envío y el valor del envío fuera de Bogotá. No están. Sí está el envío gratis a todo Bogotá; a otros lugares, por cotizar. El precio es solo el par: antes $959.800, ahora $479.900. WhatsApp: 320 880 6335.
+- Garantía, días de envío y el valor del envío fuera de Bogotá. No están. Sí está el envío gratis a todo Bogotá; a otros lugares, por cotizar. El precio es solo el par: antes $959.800, ahora $479.900. WhatsApp: 320 874 7279.
 - Ficha técnica que no esté en las fotos (memoria, procesador, pulgadas).
 - El ancho de las patas es de 12 cm a 19 cm.
