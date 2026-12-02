@@ -18,9 +18,10 @@ Abre [http://localhost:8080](http://localhost:8080).
 
 Número: **320 874 7279** (`573208747279` en el enlace).
 
-El mensaje que se abre pide el par (cantidad 2), el carro y la ciudad:
+El mensaje que se abre pide el par (las 2), el carro y la ciudad. Después de cada dos puntos queda un espacio para escribir:
 
-“Hola Santiago, quiero el par de cabeceros con tablet, cantidad 2, por $479.900. Mi carro es ____ y mi ciudad es ____.”
+“Hola Santiago, quiero el par de cabeceros con tablet, las 2 por $479.900. Mi carro es: 
+Mi ciudad es: ”
 
 ## Fotos y videos que usa la página
 
