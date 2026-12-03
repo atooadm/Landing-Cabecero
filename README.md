@@ -40,7 +40,7 @@ Están en `docs/assets/media/`:
 
 El pedido va en la barra fija de abajo, en el celular y en el computador: «Promoción del 50%», antes $959.800, ahora $479.900, botón «Pedir ahora».
 
-Debajo del nombre dice: envío gratis a todo Bogotá. Envíos a otros lugares por cotizar.
+Debajo de la oferta dice: envío gratis a todo Bogotá. En Bogotá la entrega es en un plazo de 48 horas (van a entregar; no es envío inmediato). Envíos a otros lugares por cotizar. Se reciben pagos contra entrega. Si el pago es en línea, se recibe por Bre-B.
 
 ## Publicar en GitHub Pages (gratis)
 
@@ -59,6 +59,6 @@ GitHub la confirma arriba en esa pantalla. La primera vez puede tardar un minuto
 
 ## Qué no incluye
 
-- Garantía, días de envío y el valor del envío fuera de Bogotá. No están. Sí está el envío gratis a todo Bogotá; a otros lugares, por cotizar. El precio es solo el par: antes $959.800, ahora $479.900. WhatsApp: 320 874 7279.
+- Garantía y el valor del envío fuera de Bogotá. No están. Sí está el envío gratis a todo Bogotá, con entrega en un plazo de 48 horas (van a entregar; no es inmediato). A otros lugares, por cotizar. Se reciben pagos contra entrega. Si el pago es en línea, se recibe por Bre-B. El precio es solo el par: antes $959.800, ahora $479.900. WhatsApp: 320 874 7279.
 - Ficha técnica que no esté en las fotos (memoria, procesador, pulgadas).
 - El ancho de las patas es de 12 cm a 19 cm.
