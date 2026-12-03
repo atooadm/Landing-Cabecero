@@ -504,6 +504,16 @@ dd {
   color: var(--ink);
 }
 
+.hero__color {
+  margin: 8px 0 0;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
 .hero__lead {
   margin: 0;
   color: var(--muted);
