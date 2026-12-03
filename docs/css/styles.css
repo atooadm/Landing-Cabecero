@@ -1318,11 +1318,28 @@ dd {
   flex: 0 0 auto;
 }
 
-.barra-pedido__pair,
-.barra-pedido__unit {
+.barra-pedido__pair {
   display: none;
   color: var(--muted);
   font-weight: 600;
+  white-space: nowrap;
+}
+
+.barra-pedido__ahora {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.barra-pedido__unit {
+  display: inline;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
   white-space: nowrap;
 }
 
@@ -1378,6 +1395,14 @@ dd {
     font-size: 1.08rem;
   }
 
+  .barra-pedido__unit {
+    font-size: 0.82rem;
+  }
+
+  .barra-pedido__ahora {
+    gap: 4px;
+  }
+
   .barra-pedido__cta {
     padding: 10px 13px;
     font-size: 0.88rem;
@@ -1423,8 +1448,7 @@ dd {
     align-items: baseline;
   }
 
-  .barra-pedido__pair,
-  .barra-pedido__unit {
+  .barra-pedido__pair {
     display: inline;
   }
 
