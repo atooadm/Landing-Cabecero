@@ -38,7 +38,7 @@ Están en `docs/assets/media/`:
 | `04-familia-viaje.jpeg` | Para los pasajeros de atrás |
 | `05-producto-pelicula.jpeg` | Pantalla de 10,1 pulgadas HD. Producto en estudio |
 
-El pedido va en la barra fija de abajo, en el celular y en el computador: «Contra entrega y Bre-B», antes $959.800, ahora $479.900, botón «Pedir ahora».
+El pedido va en la barra fija de abajo, en el celular y en el computador: «Contra entrega y Bre-B», antes $959.800, ahora $479.900 dos por uno, botón «Pedir ahora».
 
 Debajo de la oferta dice: envío gratis a todo Bogotá. En Bogotá la entrega es en un plazo de 48 horas (van a entregar; no es envío inmediato). Envíos a otros lugares por cotizar. Se reciben pagos contra entrega. Si el pago es en línea, se recibe por Bre-B.
 
