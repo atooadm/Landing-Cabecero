@@ -1323,6 +1323,7 @@ dd {
   display: none;
   color: var(--muted);
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .barra-pedido__precios {
