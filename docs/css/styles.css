@@ -1302,6 +1302,17 @@ dd {
   line-height: 1.2;
 }
 
+.barra-pedido__pago {
+  margin: 0;
+  color: var(--pine);
+  font-family: var(--font-display);
+  font-size: clamp(0.8rem, 4.2vw, 1.35rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  white-space: nowrap;
+}
+
 .barra-pedido__promo svg {
   color: var(--gold);
   flex: 0 0 auto;
