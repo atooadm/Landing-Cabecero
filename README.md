@@ -3,7 +3,7 @@
 Landing corta, en español (Colombia), de **Santiago Asesor / Smart EV Power**.
 Sitio estático en `docs/`. Sirve en GitHub Pages gratis, sin build.
 
-El producto en las fotos es **Aprix**. La promoción es dos por uno: **antes $959.800**, **ahora $479.900 las dos** (ahorro **$479.900**). Sí se puede comprar de a una, pero hay que cotizarla por WhatsApp; no hay precio de una sola. No inventes envío, garantía ni ciudades.
+El producto en las fotos es **Aprix**. La promoción es 2 x 1: **antes $959.800**, **ahora $479.900 las dos** (ahorro **$479.900**). Sí se puede comprar de a una, pero hay que cotizarla por WhatsApp; no hay precio de una sola. No inventes envío, garantía ni ciudades.
 
 ## Verla en el computador
 
