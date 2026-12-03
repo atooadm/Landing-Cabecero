@@ -3,7 +3,7 @@
 Landing corta, en español (Colombia), de **Santiago Asesor / Smart EV Power**.
 Sitio estático en `docs/`. Sirve en GitHub Pages gratis, sin build.
 
-El producto en las fotos es **Aprix**. Solo se vende el par: **antes $959.800**, **ahora $479.900 las dos** (ahorro **$479.900**). No se vende una sola tablet. No inventes envío, garantía ni ciudades.
+El producto en las fotos es **Aprix**. La promoción es dos por uno: **antes $959.800**, **ahora $479.900 las dos** (ahorro **$479.900**). Sí se puede comprar de a una, pero hay que cotizarla por WhatsApp; no hay precio de una sola. No inventes envío, garantía ni ciudades.
 
 ## Verla en el computador
 
@@ -38,7 +38,7 @@ Están en `docs/assets/media/`:
 | `04-familia-viaje.jpeg` | Para los pasajeros de atrás |
 | `05-producto-pelicula.jpeg` | Pantalla de 10,1 pulgadas HD. Producto en estudio |
 
-El pedido va en la barra fija de abajo, en el celular y en el computador: «Promoción del 50%», antes $959.800, ahora $479.900, botón «Pedir ahora».
+El pedido va en la barra fija de abajo, en el celular y en el computador: «Contra entrega y Bre-B», antes $959.800, ahora $479.900, botón «Pedir ahora».
 
 Debajo de la oferta dice: envío gratis a todo Bogotá. En Bogotá la entrega es en un plazo de 48 horas (van a entregar; no es envío inmediato). Envíos a otros lugares por cotizar. Se reciben pagos contra entrega. Si el pago es en línea, se recibe por Bre-B.
 
@@ -59,6 +59,6 @@ GitHub la confirma arriba en esa pantalla. La primera vez puede tardar un minuto
 
 ## Qué no incluye
 
-- Garantía y el valor del envío fuera de Bogotá. No están. Sí está el envío gratis a todo Bogotá, con entrega en un plazo de 48 horas (van a entregar; no es inmediato). A otros lugares, por cotizar. Se reciben pagos contra entrega. Si el pago es en línea, se recibe por Bre-B. El precio es solo el par: antes $959.800, ahora $479.900. WhatsApp: 320 874 7279.
+- Garantía y el valor del envío fuera de Bogotá. No están. Sí está el envío gratis a todo Bogotá, con entrega en un plazo de 48 horas (van a entregar; no es inmediato). A otros lugares, por cotizar. Se reciben pagos contra entrega. Si el pago es en línea, se recibe por Bre-B. El precio de la promoción es las dos: antes $959.800, ahora $479.900. WhatsApp: 320 874 7279.
 - Ficha técnica que no esté en las fotos (memoria, procesador, pulgadas).
 - El ancho de las patas es de 12 cm a 19 cm.
