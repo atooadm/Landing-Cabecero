@@ -18,6 +18,19 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" as="image" href="assets/media/00-hero-Car_seat_headrest_tablet_display_20260921164400.jpeg">
   <link rel="stylesheet" href="css/styles.css">
+  <!-- Meta Pixel -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1940076273642552');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=1940076273642552&ev=PageView&noscript=1"/></noscript>
+  <!-- Fin Meta Pixel -->
 </head>
 <body>
   <canvas id="snow-canvas" class="snow-canvas" aria-hidden="true"></canvas>
@@ -696,5 +709,29 @@
   </aside>
 
   <script src="js/snow.js" defer></script>
+  <script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
+    if (!a || typeof fbq !== 'function') return;
+    var sec = a.closest('section, aside');
+    fbq('track', 'Contact', {
+      content_name: 'Cabeceros Aprix 2x1',
+      value: 479900,
+      currency: 'COP',
+      boton: sec && sec.id ? sec.id : (sec ? sec.className : 'sin_seccion')
+    });
+  });
+  (function () {
+    var obj = document.getElementById('especificaciones');
+    if (!obj || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      if (entries.some(function (x) { return x.isIntersecting; }) && typeof fbq === 'function') {
+        fbq('track', 'ViewContent', { content_name: 'Cabeceros Aprix 2x1', value: 479900, currency: 'COP' });
+        io.disconnect();
+      }
+    }, { threshold: 0.3 });
+    io.observe(obj);
+  })();
+  </script>
 </body>
 </html>
